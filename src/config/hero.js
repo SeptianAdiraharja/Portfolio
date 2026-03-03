@@ -15,5 +15,7 @@ export const HERO_CONTENT = {
     { name: "React.js", color: "bg-blue-500" },
     { name: "Tailwind CSS", color: "bg-cyan-500" },
     { name: "JavaScript", color: "bg-yellow-500" },
+    { name: "Laravel", color: "bg-red-500" },
+    { name: "Bootstrap", color: "bg-purple-500" },
   ],
 };
